@@ -1,0 +1,17 @@
+@import "../styles/global.css";
+
+.ingredient {
+  /* position: relative; */
+}
+.ingredient-link {
+  &:hover {
+    color: inherit;
+  }
+}
+
+.hover-reveal {
+  position: absolute;
+  img {
+    width: 400px;
+  }
+}

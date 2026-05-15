@@ -1,0 +1,35 @@
+.snail-link {
+  position: fixed;
+  bottom: -5px;
+  left: 85vw;
+  z-index: 9999;
+  pointer-events: auto;
+}
+
+.snail {
+  width: 200px;
+  display: block;
+  animation:
+    snailMove 90s linear infinite,
+    snailWiggle 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes snailMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-120vw);
+  }
+}
+
+@keyframes snailWiggle {
+  from {
+    rotate: -0.5deg;
+  }
+
+  to {
+    rotate: 0.5deg;
+  }
+}

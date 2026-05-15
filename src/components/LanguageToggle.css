@@ -1,0 +1,30 @@
+@import "../styles/global.css";
+
+.language-toggle {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  font-family: altehaas, sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  z-index: 9999;
+  font-size: 1.5rem;
+}
+
+.language-toggle button {
+  background-color: transparent;
+  border: 2px solid transparent;
+  padding: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--color-primary);
+}
+
+.language-toggle button.selected {
+  background-color: var(--color-primary);
+  color: var(--color-accent);
+  border: 2px solid var(--color-primary);
+}

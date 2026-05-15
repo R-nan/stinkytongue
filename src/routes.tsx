@@ -2,6 +2,8 @@ import { lazy, Suspense } from "react";
 import { type RouteObject } from "react-router-dom";
 
 const Index = lazy(() => import("@/pages/index"));
+const About = lazy(() => import("@/pages/about"));
+const ResearchRecipes = lazy(() => import("@/pages/research_recipes"));
 const Notfound = lazy(() => import("@/pages/404"));
 
 export const routes: Array<RouteObject> = [
@@ -10,6 +12,22 @@ export const routes: Array<RouteObject> = [
     element: (
       <Suspense>
         <Index />
+      </Suspense>
+    ),
+  },
+  {
+    path: "about",
+    element: (
+      <Suspense>
+        <About language={"en"} />
+      </Suspense>
+    ),
+  },
+  {
+    path: "research-recipes",
+    element: (
+      <Suspense>
+        <ResearchRecipes language={"en"} />
       </Suspense>
     ),
   },

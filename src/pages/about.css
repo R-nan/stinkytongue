@@ -1,0 +1,17 @@
+@import "../styles/global.css";
+
+.about-page {
+  padding-left: 30px;
+  padding-right: 30px;
+  border-radius: 8px;
+  padding-top: 80px;
+}
+
+h2 {
+  font-size: 70pt;
+  width: 85vw;
+  font-weight: 100;
+  line-height: 72pt;
+  font-family: altehaas;
+  color: #b70d0d;
+}

@@ -1,0 +1,126 @@
+:root {
+  --color-primary: #b70d0d;
+  --color-accent: pink;
+}
+
+@font-face {
+  font-family: comic;
+  src: url("../assets/fonts/ComicSansMS.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: altehaas;
+  src: url("../assets/fonts/AlteHaasGrotesk.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: altehaas;
+  src: url("../assets/fonts/AlteHaasGrotesk_Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Hide scrollbar for Webkit-based browsers (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* Ensure the body doesn't show overflow scrollbars */
+body {
+  overflow: hidden;
+}
+
+/* Standard selector */
+::selection {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Safari requires WebKit prefix for best compatibility */
+::-moz-selection {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+::-webkit-selection {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+body,
+html {
+  width: 100%;
+  height: 100%;
+  background: #f9bcd9;
+  overflow: scroll;
+  color: #b70d0d;
+  font-family: altehaas;
+}
+
+ul {
+  list-style: none;
+  width: 90%;
+  gap: 0px;
+  padding-left: 30px;
+  padding-top: 17px;
+  display: flex;
+  padding-bottom: 50px;
+  flex-direction: column;
+  align-items: flex-start;
+  position: absolute;
+  top: 0px;
+}
+
+li {
+  font-size: 10vw;
+  line-height: 10vw;
+  text-align: left;
+  position: relative;
+}
+
+li span {
+  color: #b70d0d;
+  display: inline-block;
+}
+
+li span:hover {
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: #b70d0d;
+  display: block;
+  width: 100%;
+}
+
+.gap {
+  height: 100px;
+}
+
+/* Specific hover effect for the Jungeun and Özgür links */
+#myLink:hover,
+.exception a:hover {
+  color: white;
+}
+
+li a:hover {
+  color: white;
+}
+
+.text {
+  font-size: 20pt;
+}
+
+.largeText {
+  font-size: 30pt;
+  line-height: 30pt;
+}

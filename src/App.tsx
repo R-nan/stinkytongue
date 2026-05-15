@@ -1,10 +1,18 @@
-import { Fragment } from "react";
+import { Fragment, useState } from "react";
 import { Outlet, ScrollRestoration } from "react-router-dom";
+import LanguageToggle from "@/components/LanguageToggle";
+import Snail from "./components/Snail";
 
 export default function App() {
+  const [language, setLanguage] = useState<"en" | "nl">("en");
+
   return (
     <Fragment>
-      <Outlet />
+      <Snail />
+      <Outlet context={{ language }} />
+
+      <LanguageToggle language={language} onChange={setLanguage} />
+
       <ScrollRestoration />
     </Fragment>
   );
