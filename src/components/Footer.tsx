@@ -21,7 +21,7 @@ export default function Footer() {
         </a>
       </div>
       <div className="support">
-        Supported by:{" "}
+        Supported by:
         <a href="https://www.amsterdamsfondsvoordekunst.nl/">
           <img src={afkImage} />
         </a>

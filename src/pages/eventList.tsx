@@ -18,6 +18,7 @@ export type EventType = {
   month: number;
   year: number;
   day: number;
+  time: string;
   signupLink: string;
   mapLink: string;
   images: string;

@@ -7,6 +7,8 @@ import { EventType } from "@/pages/eventList";
 import DOMPurify from "dompurify";
 import IconCalendar from "@/components/icons/IconCalendar";
 import IconMapPin from "@/components/icons/IconMapPin";
+import IconTime from "@/components/icons/IconTime";
+import Slideshow from "@/components/Slideshow";
 
 type Language = "en" | "nl";
 
@@ -70,26 +72,45 @@ export default function Event({ language }: Props) {
       <div className="event-summary">
         <div className="event-title">{event.title}</div>
         <div className="event-time-location">
-          <div className="event-time">
-            <IconCalendar /> {formattedDateLong}
+          <div className="event-details-left">
+            <div className="event-date">
+              <IconCalendar /> {formattedDateLong}
+            </div>
+            {event.time && (
+              <div className="event-time">
+                <IconTime /> {event.time}
+              </div>
+            )}
+
+            <a href={event.mapLink} className="event-location">
+              <IconMapPin />
+              {event.location}
+            </a>
+
+            <div
+              className="event-description"
+              dangerouslySetInnerHTML={{ __html: safeDescription }}
+            ></div>
           </div>
-          <a href={event.mapLink} className="event-location">
-            <IconMapPin />
-            {event.location}
-          </a>
+          {event.mapLink && (
+            <div className="event-details-right">
+              <iframe
+                src={event.mapLink}
+                height="450"
+                className="map"
+                allowFullScreen={false}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          )}
         </div>
-        <div
-          className="event-description"
-          dangerouslySetInnerHTML={{ __html: safeDescription }}
-        ></div>
-        <iframe
-          src={event.mapLink}
-          height="450"
-          className="map"
-          allowFullScreen={false}
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-        ></iframe>
+
+        {event.images && (
+          <div className="event-slideshow">
+            <Slideshow imageFolder={event.images} />
+          </div>
+        )}
       </div>
     </div>
   );

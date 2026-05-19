@@ -1,17 +1,20 @@
-.snail-link {
+.snail-container {
   position: fixed;
   bottom: -5px;
   left: 85vw;
   z-index: 9999;
+  pointer-events: none;
+}
+.snail-link {
   pointer-events: auto;
+  animation:
+    snailMove 90s linear infinite,
+    snailWiggle 0.6s ease-in-out infinite alternate;
 }
 
 .snail {
   width: 200px;
   display: block;
-  animation:
-    snailMove 90s linear infinite,
-    snailWiggle 0.6s ease-in-out infinite alternate;
 }
 
 @keyframes snailMove {

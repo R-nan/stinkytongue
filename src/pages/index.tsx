@@ -10,7 +10,7 @@ export default function Index() {
   const t = (en: string, nl: string) => (language === "en" ? en : nl);
 
   return (
-    <div>
+    <div className="home-page">
       <div className="image-overlay">
         <img src={bgImage} />
       </div>

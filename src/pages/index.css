@@ -12,3 +12,9 @@
 .image-overlay img {
   height: 100%;
 }
+
+.home-page {
+  ul {
+    position: relative;
+  }
+}

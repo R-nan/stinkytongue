@@ -1,14 +1,15 @@
 events:
   - title: Harvest Kimchi Workshop
     slug: harvest-kimchi-workshop
-    description: Coming soon! If you want to be the first ones to learn about our workshop, follow us for updates on our <a href="https://www.instagram.com/stinkytongues/">our page</a>
+    description: Coming soon! If you want to be the first ones to learn about our workshop, follow us for updates on <a href="https://www.instagram.com/stinkytongues/">our page</a>
     location: Somewhere in Amsterdam
     month: 
     year:
     day:
+    time:
     signupLink: 
     mapLink:
-    images: /public/events/harvest-kimchi/
+    images: /events/harvest-kimchi
     listImage: /public/events/harvest-kimchi/list-image.png
 
   - title: DAY ON A FARM with Stinky Tongues
@@ -18,7 +19,8 @@ events:
     month: 6
     year: 2025
     day: 20
+    time: 14:00 - 20:00
     mapLink: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d77689.69806067758!2d4.83691713477493!3d52.51890298850672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c6015e8f1baa45%3A0x217db7cc888b82b4!2sBeemstergaard%20CSA!5e0!3m2!1sen!2snl!4v1751472708926!5m2!1sen!2snl
     signupLink: https://www.eventbrite.com/e/day-on-a-farm-with-stinky-tongues-tickets-1447598278419?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl
-    images: /public/events/harvest-kimchi/
+    images: /events/day-on-a-farm
     listImage: /public/events/day-on-a-farm/list-image.jpeg

@@ -3,8 +3,11 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 40px;
+  padding: 60px 40px;
+  z-index: 1;
+  position: relative;
 }
+
 .footer-logo-container {
   pointer-events: auto;
   width: auto;

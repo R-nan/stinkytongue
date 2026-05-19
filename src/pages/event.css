@@ -36,9 +36,23 @@
 }
 
 .event-time-location {
+  display: flex;
+  justify-content: space-between;
   padding-bottom: 20px;
 }
+
+.event-details-left {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+.event-details-right {
+  width: 50%;
+}
+
 .event-time,
+.event-date,
 .event-location {
   display: inline-flex;
   svg {
@@ -47,20 +61,49 @@
 }
 
 .event-description {
+  padding: 20px 0;
+  padding-right: 20px;
   a {
     display: inline;
+    color: white;
   }
 }
 
 .map {
   border: 0;
   border-radius: 30px;
-  max-width: 40vw;
   filter: grayscale(1);
   mix-blend-mode: hard-light;
-  margin-top: 30px;
   background-color: blue;
-  max-width: 30vw;
+  width: 100%;
   right: 40px;
   bottom: 30px;
+}
+
+.event-slideshow {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+
+  .slideshow {
+    width: 100%;
+    border-radius: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .event-time-location {
+    flex-direction: column;
+  }
+  .event-details-left,
+  .event-details-right {
+    width: 100%;
+  }
+
+  .event-slideshow {
+    .slideshow {
+      width: 100%;
+    }
+  }
 }
