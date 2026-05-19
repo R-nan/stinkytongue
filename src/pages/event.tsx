@@ -5,8 +5,8 @@ import rawData from "../assets/data.yaml?raw";
 import { Link, useParams } from "react-router-dom";
 import { EventType } from "@/pages/eventList";
 import DOMPurify from "dompurify";
-import IconCalendar from "@/components/IconCalendar";
-import IconMapPin from "@/components/IconMapPin";
+import IconCalendar from "@/components/icons/IconCalendar";
+import IconMapPin from "@/components/icons/IconMapPin";
 
 type Language = "en" | "nl";
 
