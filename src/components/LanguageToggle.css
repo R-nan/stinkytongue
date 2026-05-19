@@ -8,14 +8,12 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
   z-index: 9999;
   font-size: 1.5rem;
 }
 
 .language-toggle button {
-  background-color: transparent;
-  border: 2px solid transparent;
+  background-color: var(--color-background);
   padding: 10px;
   font-size: 1rem;
   cursor: pointer;

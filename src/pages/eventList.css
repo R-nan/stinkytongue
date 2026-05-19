@@ -1,0 +1,83 @@
+@import "../styles/global.css";
+
+.events-page {
+  padding-top: 80px;
+}
+
+.event-list {
+  width: 100%;
+  padding-top: 40px;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  padding: 10px;
+  gap: 10px;
+}
+
+.heading {
+  font-size: clamp(90px, 9vw, 120px);
+  text-align: center;
+}
+
+.description {
+  font-size: 20pt;
+  line-height: 20pt;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.event-list li {
+  height: auto;
+  border-radius: 30px;
+  list-style: none;
+  background: var(--color-primary);
+  background-size: cover;
+  background-position: center;
+
+  min-height: 300px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: left;
+  position: relative;
+  display: inline-block;
+
+  &::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    opacity: 0.3;
+    border-radius: 30px;
+  }
+}
+
+/* Apply background image dynamically based on the data-background-image attribute */
+.event-list li:hover {
+  /* -webkit-text-fill-color: #f9bcd9; */
+  color: white;
+  /* background-image: url('events/' attr(data-background-image)); */
+  -webkit-text-fill-color: white;
+}
+
+.event-link {
+  color: var(--color-background);
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  font-family: altehaas;
+  font-size: clamp(10px, 9vw, 14px);
+  line-height: 1.2;
+}
+
+.event-title {
+  font-size: clamp(16px, 9vw, 20px);
+}
+
+.event-info {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}

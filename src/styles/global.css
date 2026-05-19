@@ -1,6 +1,7 @@
 :root {
   --color-primary: #b70d0d;
   --color-accent: pink;
+  --color-background: #f9bcd9;
 }
 
 @font-face {
@@ -86,14 +87,14 @@ li {
   position: relative;
 }
 
-li span {
+/* li span {
   color: #b70d0d;
   display: inline-block;
 }
 
 li span:hover {
   color: white;
-}
+} */
 
 a {
   text-decoration: none;

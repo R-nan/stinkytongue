@@ -1,5 +1,6 @@
 import { lazy, Suspense } from "react";
 import { type RouteObject } from "react-router-dom";
+import EventList from "./pages/eventList";
 
 const Index = lazy(() => import("@/pages/index"));
 const About = lazy(() => import("@/pages/about"));
@@ -20,6 +21,14 @@ export const routes: Array<RouteObject> = [
     element: (
       <Suspense>
         <About language={"en"} />
+      </Suspense>
+    ),
+  },
+  {
+    path: "events",
+    element: (
+      <Suspense>
+        <EventList language={"en"} />
       </Suspense>
     ),
   },

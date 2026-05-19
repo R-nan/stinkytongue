@@ -21,39 +21,23 @@ export default function Index() {
             {t("STINKY TONGUES", "STINKY TONGUES")}
           </Link>
         </li>
-
         <li>
-          <a href="archive.html">{t("ARCHIVE", "ARCHIEF")}</a>
+          <Link to="/events" id="eventsLink">
+            {t("EVENTS", "EVENEMENTEN")}
+          </Link>
         </li>
-
         <li>
           <Link to="/research-recipes" id="researchRecipesLink">
             {t("RESEARCH AND RECIPES", "RESEARCH EN RECEPTEN")}
           </Link>
         </li>
-
         <li>
-          <a href="agenda.html">{t("AGENDA", "AGENDA")}</a>
-        </li>
-
-        <li>
-          <a href="javascript:void(0);" id="newsletterLink">
-            {t("NEWSLETTER", "NIEUWSBRIEF")}
-          </a>
+          <a href="archive.html">{t("ARCHIVE", "ARCHIEF")}</a>
         </li>
 
         <div className="gap"></div>
 
         <li className="exception">
-          <a target="_blank" href="https://www.instagram.com/junexxyang/">
-            {t(
-              "Visual identity by June Jungeun Yang",
-              "Visuele identiteit door June Jungeun Yang",
-            )}
-          </a>
-
-          <div className="gap"></div>
-
           <a target="_blank" href="index.html">
             {t(
               "Fermentation research by Jihyun Gigi Park",
@@ -67,6 +51,15 @@ export default function Index() {
             {t(
               "Clay research by Josiah Tsang",
               "Kleionderzoek door Josiah Tsang",
+            )}
+          </a>
+
+          <div className="gap"></div>
+
+          <a target="_blank" href="https://www.instagram.com/junexxyang/">
+            {t(
+              "Visual identity by June Jungeun Yang",
+              "Visuele identiteit door June Jungeun Yang",
             )}
           </a>
 

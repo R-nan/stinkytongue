@@ -1,8 +1,5 @@
 @import "../styles/global.css";
 
-.ingredient {
-  /* position: relative; */
-}
 .ingredient-link {
   &:hover {
     color: inherit;
