@@ -5,6 +5,7 @@ import EventList from "./pages/eventList";
 const Index = lazy(() => import("@/pages/index"));
 const About = lazy(() => import("@/pages/about"));
 const ResearchRecipes = lazy(() => import("@/pages/research_recipes"));
+const Event = lazy(() => import("@/pages/event"));
 const Notfound = lazy(() => import("@/pages/404"));
 
 export const routes: Array<RouteObject> = [
@@ -29,6 +30,14 @@ export const routes: Array<RouteObject> = [
     element: (
       <Suspense>
         <EventList language={"en"} />
+      </Suspense>
+    ),
+  },
+  {
+    path: "events/:slug",
+    element: (
+      <Suspense>
+        <Event language={"en"} />
       </Suspense>
     ),
   },

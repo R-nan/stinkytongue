@@ -1,7 +1,5 @@
 import { Link } from "react-router-dom";
 import "./Ingredient.css";
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 
 export type HoverData = {
   name: string;
