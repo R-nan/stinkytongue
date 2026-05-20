@@ -1,0 +1,8 @@
+.pantry-pots {
+  position: relative;
+  display: flex;
+  justify-content: space-evenly;
+  svg {
+    width: 20vw;
+  }
+}

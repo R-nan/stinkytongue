@@ -32,6 +32,11 @@ export default function Index() {
           </Link>
         </li>
         <li>
+          <Link to="/pantry" id="pantryLink">
+            {t("PANTRY", "VOORRAADKAST")}
+          </Link>
+        </li>
+        <li>
           <a href="archive.html">{t("ARCHIVE", "ARCHIEF")}</a>
         </li>
 
