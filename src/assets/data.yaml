@@ -24,3 +24,77 @@ events:
     signupLink: https://www.eventbrite.com/e/day-on-a-farm-with-stinky-tongues-tickets-1447598278419?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl
     images: /events/day-on-a-farm
     listImage: /public/events/day-on-a-farm/list-image.jpeg
+
+  - title: DUTCH KIMCHI WORKSHOP
+    slug: dutch-kimchi-workshop
+    description: During our Dutch Kimchi Workshop, we will be making kimchi with dutch vegetables by integrating traditional Korean Fermentation technique by Gigi Park.
+    location: Buurthuis Lydia, Amsterdam
+    month: 5
+    year: 2025
+    day: 25
+    time: 14:00 - 20:00
+    mapLink: https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4873.9233899190085!2d4.881779!3d52.35298!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609004ec28aa3%3A0xd672716ca213db99!2sBuurthuis%20Lydia!5e0!3m2!1sen!2snl!4v1779312605420!5m2!1sen!2snl
+    signupLink: https://www.eventbrite.com/e/may-workshop-dutch-kimchi-tickets-1355254987149
+    images: /events/dutch-kimchi-workshop
+    listImage: /public/events/dutch-kimchi-workshop/list-image.jpeg
+pantry:
+  - title: KOHLRABI KKAKDUGI 깍두기
+    slug: kohlrabi-kkakdugi
+    type: ferementation
+    listImage: /public/pantry/ferment/kohlrabi-kkakdugi/list-image.jpg
+    slideshowImages: /pantry/ferment/kohlrabi-kkakdugi
+    ingredients: 
+      - 2 heads of kohlrabi - 1.5kg (can be replaced with daikon/radish)
+      - 2 tbsp kosher salt / sea salt (no table salt)
+      - 2 tbsp sugar
+      - 50ml fish sauce (soy sauce for vegetarian)
+      - 150g Korean hot pepper flakes (gochugaru)
+      - 2 tbsp glutinous rice flour
+      - 2 stalks of green onions, chopped
+      - 1 pear
+      - 1 white onion
+      - 2 tbsp minced garlic (about 5 or 6 cloves)
+      - 1 tbsp minced ginger (half of your thumb)
+    instructions:
+      - 1. Peel kohlrabi, rinse in cold water, and pat dry.
+      - 2. Cut it into 1cm cubes. Put into a large bowl.
+      - 3. Add kosher salt and mix well. Set aside for 30 minutes.
+      - 4. Cut your spring onion into pinky-sized pieces, slice in half, and drizzle with fish sauce (soy sauce for vegetarian).
+      - 5. Drain the juice from the kohlrabi. Taste and rinse in cold water if too salty. You can also soak them in cold water for 5 minutes and let drain.
+      - 6. Put white onion, garlic, ginger, pear, and remaining fish sauce into a food processor and blend well.
+      - "7. Make rice porridge by mixing rice flour and sugar with boiling water, adding little by little until the texture is like whipped cream. Tip: Add extra sugar if you like it sweeter."
+      - "8. Combine the mixture from steps 6 and 7 with hot pepper flakes and green onions. Tip: Use 1/4 cup hot pepper flakes for a milder version."
+      - 9. Mix your kohlrabi with the kimchi base.
+      - 10. Let it ferment for one full day outside the fridge, away from direct sunlight.
+      - 11. Enjoy the next day and store in the refrigerator.
+  - title: KOHLRABI MUL-KIMCHI 물김치
+    slug: kohlrabi-mul-kimchi
+    type: fermentation
+    listImage: /public/pantry/ferment/kohlrabi-mul-kimchi/list-image.jpg
+    slideshowImages: /pantry/ferment/kohlrabi-mul-kimchi
+    ingredients:
+      - 2 heads of kohlrabi - 1.5kg (can be replaced with daikon/radish)
+      - 2 tbsp kosher salt / sea salt (no table salt)
+      - 2 tbsp dried red pepper flakes
+      - 1 white onion
+      - 1 pear
+      - 2 stalks of green onions
+      - 2 red chilli (rawit pepper)
+      - 2 tbsp minced garlic (about 5 or 6 cloves)
+      - 1 tbsp minced ginger (half of your thumb)
+      - 10g dashi kelp
+      - 200ml water
+      - cheese cloth
+    instructions:
+      - 1. Peel kohlrabi, rinse in cold water, and pat dry.
+      - 2. Cut it into thin slices, about 5mm thick.
+      - 3. Add kosher salt and mix well. Set aside for 30 minutes.
+      - 4. Soak dashi kelp in 200ml water and let it brew.
+      - 5. Drain the juice from the kohlrabi and keep the juice. Taste your kohlrabi—if too salty, rinse quickly in cold water or soak for 5 minutes. If it’s bitter, add some sugar.
+      - 6. Prepare spring onion and rawit pepper by slitting them. Set aside.
+      - 7. Put white onion, garlic, ginger, and pear in a food processor and blend well. Place cheese cloth over a sieve and squeeze out the juice from the mixture.
+      - "8. Add the mixture from steps 5 and 6 together and stir in the pepper flakes. Tip: Use 1–2 tbsp pepper flakes for a mild version. Add fine cayenne pepper for extra spice and deeper color."
+      - 9. Place your kohlrabi slices into a kimchi jar and pour in the mixture. Place 2 red rawit peppers and spring onion on top. Make sure all the vegetables are submerged.
+      - 10. Let it ferment for one full day outside the fridge, away from direct sunlight.
+      - 11. Enjoy after 2 weeks and store in the refrigerator. Check periodically to release any gas buildup from the jar.
+

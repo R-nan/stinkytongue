@@ -64,8 +64,8 @@ export default function Pantry({ language }: Props) {
         <div className="shelf-tape">FERMENTATION LAB</div>
       </div>
 
-      <div className="pantry-self">
-        <PantryPots pantryType={"ferment"} image={""} />
+      <div className="pantry-shelf">
+        <PantryPots pantryType={"ferment"} />
       </div>
 
       <div className="shelf-clay">
@@ -73,8 +73,8 @@ export default function Pantry({ language }: Props) {
         <div className="shelf-tape">CLAY AND VESSELS</div>
       </div>
 
-      <div className="pantry-self">
-        <PantryPots pantryType={"clay"} image={""} />
+      <div className="pantry-shelf">
+        <PantryPots pantryType={"clay"} />
       </div>
 
       <WobblyLine3 />

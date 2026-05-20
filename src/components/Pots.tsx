@@ -1,8 +1,8 @@
-type Props = {
+export type PotProps = {
   image: string;
 };
 
-export default function Pot1({ image }: Props) {
+export default function Pot1({ image }: PotProps) {
   return (
     <svg viewBox="0 0 1169 1439" fill="none" xmlns="http://www.w3.org/2000/svg">
       <mask id="pot1">
@@ -33,7 +33,7 @@ export default function Pot1({ image }: Props) {
   );
 }
 
-export function Pot2({ image }: Props) {
+export function Pot2({ image }: PotProps) {
   return (
     <svg viewBox="0 0 1024 1333" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path
@@ -64,7 +64,7 @@ export function Pot2({ image }: Props) {
   );
 }
 
-export function Pot3({ image }: Props) {
+export function Pot3({ image }: PotProps) {
   return (
     <svg viewBox="0 0 974 1162" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path

@@ -91,6 +91,13 @@ export default function Event({ language }: Props) {
               className="event-description"
               dangerouslySetInnerHTML={{ __html: safeDescription }}
             ></div>
+            {event.signupLink && (
+              <div className="event-cta">
+                <Link to={event.signupLink}>
+                  <button>Sign Up</button>
+                </Link>
+              </div>
+            )}
           </div>
           {event.mapLink && (
             <div className="event-details-right">
