@@ -5,6 +5,7 @@ import tsPaths from "vite-tsconfig-paths";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
+  base: "/",
   server: {
     port: 5173,
   },
@@ -18,11 +19,7 @@ export default defineConfig({
   ],
   build: {
     rollupOptions: {
-      output: {
-        manualChunks: {
-          "react-vendor": ["react", "react-dom", "react-router-dom"],
-        },
-      },
+      output: {},
     },
   },
   optimizeDeps: {

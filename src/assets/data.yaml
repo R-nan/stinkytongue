@@ -23,7 +23,7 @@ events:
     mapLink: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d77689.69806067758!2d4.83691713477493!3d52.51890298850672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c6015e8f1baa45%3A0x217db7cc888b82b4!2sBeemstergaard%20CSA!5e0!3m2!1sen!2snl!4v1751472708926!5m2!1sen!2snl
     signupLink: https://www.eventbrite.com/e/day-on-a-farm-with-stinky-tongues-tickets-1447598278419?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl
     images: /events/day-on-a-farm
-    listImage: /public/events/day-on-a-farm/list-image.jpeg
+    listImage: /events/day-on-a-farm/list-image.jpeg
 
   - title: DUTCH KIMCHI WORKSHOP
     slug: dutch-kimchi-workshop
@@ -36,12 +36,12 @@ events:
     mapLink: https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4873.9233899190085!2d4.881779!3d52.35298!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609004ec28aa3%3A0xd672716ca213db99!2sBuurthuis%20Lydia!5e0!3m2!1sen!2snl!4v1779312605420!5m2!1sen!2snl
     signupLink: https://www.eventbrite.com/e/may-workshop-dutch-kimchi-tickets-1355254987149
     images: /events/dutch-kimchi-workshop
-    listImage: /public/events/dutch-kimchi-workshop/list-image.jpeg
+    listImage: /events/dutch-kimchi-workshop/list-image.jpeg
 pantry:
   - title: KOHLRABI KKAKDUGI 깍두기
     slug: kohlrabi-kkakdugi
     type: ferementation
-    listImage: /public/pantry/ferment/kohlrabi-kkakdugi/list-image.jpg
+    listImage: /pantry/ferment/kohlrabi-kkakdugi/list-image.jpg
     slideshowImages: /pantry/ferment/kohlrabi-kkakdugi
     ingredients: 
       - 2 heads of kohlrabi - 1.5kg (can be replaced with daikon/radish)
@@ -70,7 +70,7 @@ pantry:
   - title: KOHLRABI MUL-KIMCHI 물김치
     slug: kohlrabi-mul-kimchi
     type: fermentation
-    listImage: /public/pantry/ferment/kohlrabi-mul-kimchi/list-image.jpg
+    listImage: /pantry/ferment/kohlrabi-mul-kimchi/list-image.jpg
     slideshowImages: /pantry/ferment/kohlrabi-mul-kimchi
     ingredients:
       - 2 heads of kohlrabi - 1.5kg (can be replaced with daikon/radish)

@@ -5,6 +5,7 @@ import "./pantryItem.css";
 
 import rawData from "../../assets/data.yaml?raw";
 import Slideshow from "@/components/Slideshow";
+import WildClayPage from "./wild-clay";
 
 type Language = "en" | "nl";
 type PantryItem = {
@@ -23,6 +24,10 @@ type Props = {
 
 export default function PantryItem({ language }: Props) {
   const { slug } = useParams();
+
+  if (slug === "wild-clay") {
+    return <WildClayPage />;
+  }
   const data = yaml.parse(rawData);
   // date, title, location, type of event, past event
   const pantryItem: PantryItem = data.pantry.find(

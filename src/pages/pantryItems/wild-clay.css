@@ -1,0 +1,62 @@
+.full-image {
+  width: 100%;
+  height: auto;
+  padding: 10px 0;
+}
+
+.external-link {
+  text-decoration: none;
+  color: #b70d0d;
+  display: block;
+}
+
+.external-link h3 {
+  margin: 0;
+}
+
+.wild-clay-page {
+  padding-top: 80px;
+  h3 {
+    font-weight: 500;
+    font-size: 20px;
+  }
+  ul {
+    padding: 0;
+    position: relative;
+    li {
+      font-size: 16px;
+      line-height: 20px;
+      padding-bottom: 10px;
+    }
+  }
+  .wild-clay-image {
+    margin-bottom: 20px;
+  }
+  .section-content {
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 30px;
+  }
+  .section-heading {
+    font-size: 30px;
+
+    padding-bottom: 20px;
+  }
+  .section-paragraph {
+    padding-bottom: 40px;
+    width: 80%;
+  }
+}
+
+.pantry-item-wild-clay-slideshow {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+
+  .slideshow {
+    width: 100%;
+    border-radius: 30px;
+  }
+}
