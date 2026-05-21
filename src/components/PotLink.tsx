@@ -13,7 +13,9 @@ export default function PotLink({ potType: Pot, image, link, title }: Props) {
   return (
     <div className="pot-link">
       <Link to={link} className="pot-link-content">
-        <Pot image={image} />
+        <div className="pot-image">
+          <Pot image={image} />
+        </div>
         <div className="title">{title}</div>
       </Link>
     </div>

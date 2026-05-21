@@ -1,10 +1,26 @@
 import TopBar from "@/components/TopBar";
 import "./about.css";
+import { motion, type Variants } from "framer-motion";
 
 type Language = "en" | "nl";
 
 type Props = {
   language: Language;
+};
+
+const fadeUp: Variants = {
+  hidden: {
+    opacity: 0,
+    y: 30,
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 1.5,
+      ease: [0.22, 1, 0.36, 1],
+    },
+  },
 };
 
 export default function About({ language }: Props) {
@@ -24,13 +40,33 @@ export default function About({ language }: Props) {
   return (
     <div className="about-page">
       <TopBar />
-      <h2 className="largetext">{content[language].title}</h2>
-
+      <motion.h2
+        className="largetext"
+        variants={fadeUp}
+        initial="hidden"
+        animate="visible"
+      >
+        {content[language].title}
+      </motion.h2>
       <div className="gap"></div>
 
       <div className="column">
-        <p className="text about-body">{content[language].body}</p>
+        <motion.p
+          className="text about-body"
+          variants={fadeUp}
+          initial="hidden"
+          animate="visible"
+          transition={{
+            delay: 0.2,
+            duration: 0.8,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+        >
+          {content[language].body}
+        </motion.p>
       </div>
+
+      <div className="gap"></div>
     </div>
   );
 }

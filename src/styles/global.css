@@ -4,6 +4,15 @@
   --color-background: #f9bcd9;
 }
 
+.app {
+  opacity: 0;
+}
+
+.app.ready {
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
 @font-face {
   font-family: comic;
   src: url("../assets/fonts/ComicSansMS.woff2") format("woff2");

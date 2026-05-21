@@ -2,6 +2,9 @@
 
 .events-page {
   padding-top: 80px;
+  .heading {
+    width: 100%;
+  }
 }
 
 .event-list {

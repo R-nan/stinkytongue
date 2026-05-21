@@ -1,3 +1,12 @@
+.pot-image {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: center;
+}
+
+.pot-link-content:hover .pot-image {
+  transform: scale(1.08);
+}
+
 .pot-link-content {
   display: flex;
   align-items: center;

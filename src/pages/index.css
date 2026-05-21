@@ -17,4 +17,24 @@
   ul {
     position: relative;
   }
+
+  li {
+    /* padding-bottom: 50px; */
+  }
+
+  .exception {
+    padding-top: 200px;
+    a {
+      padding-bottom: 100px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page {
+    li {
+      font-size: 60px;
+      line-height: 60px;
+    }
+  }
 }

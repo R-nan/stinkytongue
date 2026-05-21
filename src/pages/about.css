@@ -8,10 +8,17 @@
 }
 
 h2 {
-  font-size: 70pt;
+  font-size: 60pt;
   width: 85vw;
   font-weight: 100;
-  line-height: 72pt;
+  line-height: 62pt;
   font-family: altehaas;
   color: #b70d0d;
+}
+
+@media (max-width: 768px) {
+  h2 {
+    font-size: 40px;
+    line-height: 50px;
+  }
 }

@@ -1,6 +1,31 @@
 import { Link, useOutletContext } from "react-router-dom";
 import bgImage from "../assets/girlplaying.svg";
 import "./index.css";
+import { motion, type Variants } from "framer-motion";
+
+const listVariants: Variants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.15, // delay between each li
+    },
+  },
+};
+
+const itemVariants: Variants = {
+  hidden: {
+    opacity: 0,
+    y: -20, // starts slightly higher
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.5,
+      ease: "easeOut",
+    },
+  },
+};
 
 export default function Index() {
   const { language } = useOutletContext<{
@@ -14,43 +39,38 @@ export default function Index() {
       <div className="image-overlay">
         <img src={bgImage} />
       </div>
-
-      <ul>
-        <li>
+      <motion.ul variants={listVariants} initial="hidden" animate="visible">
+        <motion.li variants={itemVariants}>
           <Link to="/about" id="aboutLink">
             {t("STINKY TONGUES", "STINKY TONGUES")}
           </Link>
-        </li>
-        <li>
+        </motion.li>
+        <motion.li variants={itemVariants}>
           <Link to="/events" id="eventsLink">
             {t("EVENTS", "EVENEMENTEN")}
           </Link>
-        </li>
-        <li>
+        </motion.li>
+        {/* <li>
           <Link to="/research-recipes" id="researchRecipesLink">
             {t("RESEARCH AND RECIPES", "RESEARCH EN RECEPTEN")}
           </Link>
-        </li>
-        <li>
+        </li> */}
+        <motion.li variants={itemVariants}>
           <Link to="/pantry" id="pantryLink">
             {t("PANTRY", "VOORRAADKAST")}
           </Link>
-        </li>
-        <li>
+        </motion.li>
+        <motion.li variants={itemVariants}>
           <a href="archive.html">{t("ARCHIVE", "ARCHIEF")}</a>
-        </li>
+        </motion.li>
 
-        <div className="gap"></div>
-
-        <li className="exception">
+        <motion.li variants={itemVariants} className="exception">
           <a target="_blank" href="index.html">
             {t(
               "Fermentation research by Jihyun Gigi Park",
               "Fermentatieonderzoek door Jihyun Gigi Park",
             )}
           </a>
-
-          <div className="gap"></div>
 
           <a target="_blank" href="https://www.thebirdtsang.com/">
             {t(
@@ -59,8 +79,6 @@ export default function Index() {
             )}
           </a>
 
-          <div className="gap"></div>
-
           <a target="_blank" href="https://www.instagram.com/junexxyang/">
             {t(
               "Visual identity by June Jungeun Yang",
@@ -68,16 +86,14 @@ export default function Index() {
             )}
           </a>
 
-          <div className="gap"></div>
-
           <a target="_blank" href="https://ozgurdenizkoldas.com">
             {t(
               "Web design by Özgür Deniz Koldaş",
               "Webontwerp door Özgür Deniz Koldaş",
             )}
           </a>
-        </li>
-      </ul>
+        </motion.li>
+      </motion.ul>
     </div>
   );
 }

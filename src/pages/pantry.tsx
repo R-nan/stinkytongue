@@ -1,16 +1,34 @@
 import TopBar from "@/components/TopBar";
 import "./pantry.css";
-import Ingredient from "@/components/Ingredient";
-import { useState } from "react";
-import { HoverData } from "@/components/Ingredient";
-import GlobalHoverReveal from "@/components/GlobalHoverReveal";
 import WobblyLine1, { WobblyLine2, WobblyLine3 } from "@/components/WobblyLine";
 import PantryPots from "@/components/PantryPots";
+import { motion, Variants } from "framer-motion";
 
 type Language = "en" | "nl";
 
 type Props = {
   language: Language;
+};
+
+const container = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.2,
+    },
+  },
+};
+
+const fadeUp: Variants = {
+  hidden: { opacity: 0, y: 25 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.7,
+      ease: [0.22, 1, 0.36, 1],
+    },
+  },
 };
 
 export default function Pantry({ language }: Props) {
@@ -27,57 +45,44 @@ export default function Pantry({ language }: Props) {
     },
   };
 
-  const rawImages = import.meta.glob("../assets/ingredients/*/*/list-image.*", {
-    eager: true,
-    import: "default",
-  });
-
-  const ingredients = Object.entries(rawImages).map(([path, image]) => {
-    // extract folder name
-    const match = path.match(/ingredients\/([^/]+)\/([^/]+)\//);
-
-    const category = match?.[1] ?? "unknown";
-    const slug = match?.[2] ?? "unknown";
-
-    // titleize
-    const name = slug
-      .replace(/[-_]/g, " ")
-      .replace(/\b\w/g, (char) => char.toUpperCase());
-
-    return {
-      category,
-      slug,
-      name,
-      image: image as string,
-    };
-  });
-
-  const [hovered, setHovered] = useState<HoverData | null>(null);
-
   return (
-    <div className="pantry-page">
+    <motion.div
+      className="pantry-page"
+      initial="hidden"
+      animate="visible"
+      variants={container}
+    >
       <TopBar />
-      <h2 className="largetext">{content[language].title}</h2>
+      <motion.h2 className="largetext" variants={fadeUp}>
+        {content[language].title}
+      </motion.h2>
+      <motion.div variants={fadeUp} transition={{ delay: 0.2 }}>
+        <div className="shelf-ferment">
+          <WobblyLine1 />
+          <div className="shelf-tape">FERMENTATION LAB</div>
+        </div>
+      </motion.div>
 
-      <div className="shelf-ferment">
-        <WobblyLine1 />
-        <div className="shelf-tape">FERMENTATION LAB</div>
-      </div>
+      <motion.div variants={fadeUp} transition={{ delay: 0.8 }}>
+        <div className="pantry-shelf">
+          <PantryPots pantryType={"ferment"} />
+        </div>
+      </motion.div>
+      <motion.div variants={fadeUp} transition={{ delay: 0.3 }}>
+        <div className="shelf-clay">
+          <WobblyLine2 />
+          <div className="shelf-tape">CLAY AND VESSELS</div>
+        </div>
+      </motion.div>
+      <motion.div variants={fadeUp} transition={{ delay: 0.9 }}>
+        <div className="pantry-shelf">
+          <PantryPots pantryType={"clay"} />
+        </div>
+      </motion.div>
 
-      <div className="pantry-shelf">
-        <PantryPots pantryType={"ferment"} />
-      </div>
-
-      <div className="shelf-clay">
-        <WobblyLine2 />
-        <div className="shelf-tape">CLAY AND VESSELS</div>
-      </div>
-
-      <div className="pantry-shelf">
-        <PantryPots pantryType={"clay"} />
-      </div>
-
-      <WobblyLine3 />
-    </div>
+      <motion.div variants={fadeUp} transition={{ delay: 0.4 }}>
+        <WobblyLine3 />
+      </motion.div>
+    </motion.div>
   );
 }

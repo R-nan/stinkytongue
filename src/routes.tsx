@@ -43,14 +43,14 @@ export const routes: Array<RouteObject> = [
       </Suspense>
     ),
   },
-  {
-    path: "research-recipes",
-    element: (
-      <Suspense>
-        <ResearchRecipes language={"en"} />
-      </Suspense>
-    ),
-  },
+  // {
+  //   path: "research-recipes",
+  //   element: (
+  //     <Suspense>
+  //       <ResearchRecipes language={"en"} />
+  //     </Suspense>
+  //   ),
+  // },
   {
     path: "pantry",
     element: (

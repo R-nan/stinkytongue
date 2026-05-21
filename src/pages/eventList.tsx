@@ -3,6 +3,7 @@ import "./eventList.css";
 import yaml from "yaml";
 import rawData from "../assets/data.yaml?raw";
 import { Link } from "react-router-dom";
+import { motion, type Variants } from "framer-motion";
 
 type Language = "en" | "nl";
 
@@ -23,6 +24,31 @@ export type EventType = {
   mapLink: string;
   images: string;
   listImage: string;
+};
+
+const listVariants: Variants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.3,
+      delayChildren: 0.2,
+    },
+  },
+};
+
+const itemVariants: Variants = {
+  hidden: {
+    opacity: 0,
+    y: -15,
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.8,
+      ease: [0.22, 1, 0.36, 1],
+    },
+  },
 };
 
 export default function EventList({ language }: Props) {
@@ -53,7 +79,7 @@ export default function EventList({ language }: Props) {
     }
 
     return (
-      <li key={event.slug}>
+      <motion.li key={event.slug} variants={itemVariants}>
         <Link to={`/events/${event.slug}`} className="event-list-link">
           <div
             className="event-list-item-background"
@@ -68,7 +94,7 @@ export default function EventList({ language }: Props) {
             <span className="event-list-subtitle">{formattedDate}</span>
           </div>
         </Link>
-      </li>
+      </motion.li>
     );
   });
 
@@ -88,7 +114,14 @@ export default function EventList({ language }: Props) {
       <h2 className="heading">{content[language].title}</h2>
       <p className="description">{content[language].description}</p>
 
-      <ul className="event-list">{events}</ul>
+      <motion.ul
+        className="event-list"
+        variants={listVariants}
+        initial="hidden"
+        animate="visible"
+      >
+        {events}
+      </motion.ul>
       <svg>
         <defs>
           <filter id="noise1">
