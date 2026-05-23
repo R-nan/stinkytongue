@@ -97,4 +97,44 @@ pantry:
       - 9. Place your kohlrabi slices into a kimchi jar and pour in the mixture. Place 2 red rawit peppers and spring onion on top. Make sure all the vegetables are submerged.
       - 10. Let it ferment for one full day outside the fridge, away from direct sunlight.
       - 11. Enjoy after 2 weeks and store in the refrigerator. Check periodically to release any gas buildup from the jar.
-
+archives:
+  - title: Clay Workshop at Buurhuis Lydia
+    description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/clay-workshop
+    slug: clay-workshop
+  - title: Kimchi Workshop with Gigi
+    description: We spent a day learning from our very own kimchi meastro how to make kimchi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/kimchi-workshop
+    slug: kimchi-workshop
+  - title: Clay Workshop at Buurhuis Lydia
+    description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/clay-workshop
+    slug: clay-workshop
+  - title: Kimchi Workshop with Gigi
+    description: We spent a day learning from our very own kimchi meastro how to make kimchi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/kimchi-workshop
+    slug: kimchi-workshop
+  - title: Clay Workshop at Buurhuis Lydia
+    description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/clay-workshop
+    slug: clay-workshop
+  - title: Kimchi Workshop with Gigi
+    description: We spent a day learning from our very own kimchi meastro how to make kimchi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/kimchi-workshop
+    slug: kimchi-workshop
+  - title: Clay Workshop at Buurhuis Lydia
+    description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/clay-workshop
+    slug: clay-workshop
+  - title: Kimchi Workshop with Gigi
+    description: We spent a day learning from our very own kimchi meastro how to make kimchi.
+    listImage: /archive/clay-workshop/image1.jpeg
+    imageFolder: /archive/kimchi-workshop
+    slug: kimchi-workshop

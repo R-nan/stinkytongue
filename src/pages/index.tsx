@@ -61,7 +61,9 @@ export default function Index() {
           </Link>
         </motion.li>
         <motion.li variants={itemVariants}>
-          <a href="archive.html">{t("ARCHIVE", "ARCHIEF")}</a>
+          <Link to="/archive" id="archiveLink">
+            {t("ARCHIVE", "ARCHIEF")}
+          </Link>
         </motion.li>
 
         <motion.li variants={itemVariants} className="exception">

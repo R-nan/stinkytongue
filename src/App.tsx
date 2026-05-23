@@ -17,7 +17,7 @@ export default function App() {
         <Snail />
         <Outlet context={{ language }} />
         <Footer />
-        <LanguageToggle language={language} onChange={setLanguage} />
+        {/* <LanguageToggle language={language} onChange={setLanguage} /> */}
 
         <ScrollRestoration />
       </div>

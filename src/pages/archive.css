@@ -1,0 +1,105 @@
+.archive-page {
+  padding-top: 80px;
+  .heading {
+    width: 100%;
+  }
+}
+
+.heading {
+  font-size: clamp(90px, 9vw, 120px);
+  text-align: center;
+}
+
+.archive-list {
+  width: 100%;
+  padding-top: 40px;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  padding: 10px;
+  gap: 10px;
+}
+
+.archive-list li {
+  height: auto;
+  border-radius: 30px;
+  list-style: none;
+  background: var(--color-primary);
+  background-size: cover;
+  background-position: center;
+
+  min-height: 300px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: left;
+  position: relative;
+  display: inline-block;
+}
+
+/* Apply background image dynamically based on the data-background-image attribute */
+.archive-list li:hover {
+  .event-list-item-background:after {
+    opacity: 0.5;
+    transition: opacity 0.3s;
+  }
+}
+
+.archive-list-link {
+  color: white;
+  font-family: altehaas;
+  font-size: clamp(10px, 9vw, 14px);
+  line-height: 1.2;
+  display: flex;
+  justify-content: center;
+}
+
+.archive-list-item-background {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  background-position: 50% 50%;
+  border: 10px solid var(--color-primary);
+  animation: wiggle;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  border-radius: 30px;
+
+  &::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    opacity: 0.3;
+    border-radius: 19px;
+    transition: opacity 0.3s;
+  }
+}
+
+.archive-list-title {
+  font-size: clamp(16px, 9vw, 20px);
+  font-weight: bold;
+  text-align: center;
+}
+
+.archive-list-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  bottom: 20px;
+  padding: 0 20px;
+}
+
+@keyframes wiggle {
+  0% {
+    filter: url(#noise1);
+  }
+  50% {
+    filter: url(#noise2);
+  }
+  100% {
+    filter: url(#noise3);
+  }
+}
