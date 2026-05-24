@@ -100,41 +100,41 @@ pantry:
 archives:
   - title: Clay Workshop at Buurhuis Lydia
     description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/clay-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archives/clay-workshop
     slug: clay-workshop
   - title: Kimchi Workshop with Gigi
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/kimchi-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archives/kimchi-workshop
     slug: kimchi-workshop
   - title: Clay Workshop at Buurhuis Lydia
     description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/clay-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archives/clay-workshop
     slug: clay-workshop
   - title: Kimchi Workshop with Gigi
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/kimchi-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archives/kimchi-workshop
     slug: kimchi-workshop
   - title: Clay Workshop at Buurhuis Lydia
     description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/clay-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archives/clay-workshop
     slug: clay-workshop
   - title: Kimchi Workshop with Gigi
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/kimchi-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archives/kimchi-workshop
     slug: kimchi-workshop
   - title: Clay Workshop at Buurhuis Lydia
     description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/clay-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archives/clay-workshop
     slug: clay-workshop
   - title: Kimchi Workshop with Gigi
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
-    listImage: /archive/clay-workshop/image1.jpeg
-    imageFolder: /archive/kimchi-workshop
+    listImage: /archives/clay-workshop/image1.jpeg
+    imageFolder: /archivess/kimchi-workshop
     slug: kimchi-workshop

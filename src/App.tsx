@@ -20,6 +20,18 @@ export default function App() {
         {/* <LanguageToggle language={language} onChange={setLanguage} /> */}
 
         <ScrollRestoration />
+        {/* <ScrollRestoration
+  getKey={(location) => {
+    const path = location.pathname;
+
+    const disable =
+      path === "/" ||
+      path === "/archives" ||
+      path === "/events";
+
+    return disable ? null : location.key;
+  }}
+/> */}
       </div>
     </Fragment>
   );

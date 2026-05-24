@@ -9,6 +9,7 @@ const Event = lazy(() => import("@/pages/event"));
 const Pantry = lazy(() => import("@/pages/pantry"));
 const PantryItem = lazy(() => import("@/pages/pantryItems/pantryItem"));
 const Archive = lazy(() => import("@/pages/archive"));
+const ArchiveItem = lazy(() => import("@/pages/archiveItem"));
 const Notfound = lazy(() => import("@/pages/404"));
 
 export const routes: Array<RouteObject> = [
@@ -69,10 +70,18 @@ export const routes: Array<RouteObject> = [
     ),
   },
   {
-    path: "archive",
+    path: "archives",
     element: (
       <Suspense>
         <Archive />
+      </Suspense>
+    ),
+  },
+  {
+    path: "archives/:slug",
+    element: (
+      <Suspense>
+        <ArchiveItem />
       </Suspense>
     ),
   },

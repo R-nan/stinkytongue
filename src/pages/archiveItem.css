@@ -1,0 +1,30 @@
+.archive-item-page {
+  padding: 80px 20px 20px;
+
+  .archive-item-heading {
+    font-size: 40px;
+    line-height: 40px;
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .archive-item-description {
+    padding: 20px 0;
+  }
+
+  .archive-item-gallery {
+    columns: 3 250px;
+    column-gap: 10px;
+  }
+
+  .archive-item-gallery-item {
+    break-inside: avoid;
+    margin-bottom: 10px;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  }
+}
