@@ -73,7 +73,7 @@ export default function Archive() {
   return (
     <div className="archive-page">
       <TopBar />
-      <h2 className="heading">Archive</h2>
+      <h2 className="heading">ARCHIVE</h2>
 
       <motion.ul
         className="archive-list"

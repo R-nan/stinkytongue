@@ -67,7 +67,7 @@ export default function Index() {
         </motion.li>
 
         <motion.li variants={itemVariants} className="exception">
-          <a target="_blank" href="index.html">
+          <a target="_blank" href="https://www.instagram.com/damchi_kimch">
             {t(
               "Fermentation research by Jihyun Gigi Park",
               "Fermentatieonderzoek door Jihyun Gigi Park",
@@ -85,13 +85,6 @@ export default function Index() {
             {t(
               "Visual identity by June Jungeun Yang",
               "Visuele identiteit door June Jungeun Yang",
-            )}
-          </a>
-
-          <a target="_blank" href="https://ozgurdenizkoldas.com">
-            {t(
-              "Web design by Özgür Deniz Koldaş",
-              "Webontwerp door Özgür Deniz Koldaş",
             )}
           </a>
         </motion.li>

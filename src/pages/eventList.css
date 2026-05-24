@@ -43,6 +43,14 @@
   text-align: left;
   position: relative;
   display: inline-block;
+
+  &.event-past {
+    .event-list-item-background {
+      border-color: grey;
+      animation: none;
+      filter: grayscale(100%);
+    }
+  }
 }
 
 /* Apply background image dynamically based on the data-background-image attribute */

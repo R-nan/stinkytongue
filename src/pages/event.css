@@ -109,6 +109,10 @@
   }
 }
 
+.event-cta {
+  display: flex;
+}
+
 @media (max-width: 768px) {
   .event-time-location {
     flex-direction: column;

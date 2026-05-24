@@ -50,3 +50,11 @@
     height: 30px;
   }
 }
+
+@media (max-width: 768px) {
+  .footer {
+    .footer-logo-container {
+      display: none;
+    }
+  }
+}

@@ -24,6 +24,7 @@ export type EventType = {
   mapLink: string;
   images: string;
   listImage: string;
+  archived: boolean;
 };
 
 const listVariants: Variants = {
@@ -65,6 +66,7 @@ export default function EventList({ language }: Props) {
 
   const data = yaml.parse(rawData);
   // date, title, location, type of event, past event
+  const now = new Date();
 
   const events = data.events.map((event: EventType) => {
     const date = new Date(event.year, event.month, event.day);
@@ -73,13 +75,18 @@ export default function EventList({ language }: Props) {
       month: "short",
       day: "numeric",
     });
+    const hasPassed = date ? date.getTime() < now.getTime() : false;
 
     if (!event.year || !event.month || !event.day) {
       formattedDate = "Date and time to be confirmed";
     }
 
     return (
-      <motion.li key={event.slug} variants={itemVariants}>
+      <motion.li
+        key={event.slug}
+        variants={itemVariants}
+        className={hasPassed ? "event-past" : ""}
+      >
         <Link to={`/events/${event.slug}`} className="event-list-link">
           <div
             className="event-list-item-background"
@@ -98,16 +105,6 @@ export default function EventList({ language }: Props) {
     );
   });
 
-  //delete newsletter
-  //recall agenda to events
-  //archive on bottom of home
-  // archive is photos
-  // grid of photos
-  // description of photo
-  // workshop m
-  // change to recepie page to Pantry
-  // zoomed in image with pot silouette
-  //
   return (
     <div className="events-page">
       <TopBar />

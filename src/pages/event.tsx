@@ -49,16 +49,6 @@ export default function Event({ language }: Props) {
 
   const safeDescription = DOMPurify.sanitize(event.description);
 
-  //delete newsletter
-  //recall agenda to events
-  //archive on bottom of home
-  // archive is photos
-  // grid of photos
-  // description of photo
-  // workshop m
-  // change to recepie page to Pantry
-  // zoomed in image with pot silouette
-  //
   return (
     <div className="event-page">
       <TopBar />
@@ -91,13 +81,18 @@ export default function Event({ language }: Props) {
               className="event-description"
               dangerouslySetInnerHTML={{ __html: safeDescription }}
             ></div>
-            {event.signupLink && (
-              <div className="event-cta">
+            <div className="event-cta">
+              {event.signupLink && (
                 <Link to={event.signupLink}>
                   <button>Sign Up</button>
                 </Link>
-              </div>
-            )}
+              )}
+              {event.archived && (
+                <Link to={`/archives/${event.slug}`}>
+                  <button>Gallery</button>
+                </Link>
+              )}
+            </div>
           </div>
           {event.mapLink && (
             <div className="event-details-right">

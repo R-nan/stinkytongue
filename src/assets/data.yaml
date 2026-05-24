@@ -17,7 +17,7 @@ events:
     description: This July, Stinkytongues invites you on the farm! Day on a Farm is a full-day programme with two hands-on workshops and a shared lunch in between. Craft your own clay fermentation pot and make seasonal summer kimchi using fresh veggies grown by our partner farm, <a href="https://www.instagram.com/the__land/">@the_land</a> Come spend a summer day with us - to embrace the green, feel the soil, and ferment together. 
     location: Beemstergaard CSA, Zuidoostbeemster
     month: 6
-    year: 2025
+    year: 2026
     day: 20
     time: 14:00 - 20:00
     mapLink: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d77689.69806067758!2d4.83691713477493!3d52.51890298850672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c6015e8f1baa45%3A0x217db7cc888b82b4!2sBeemstergaard%20CSA!5e0!3m2!1sen!2snl!4v1751472708926!5m2!1sen!2snl
@@ -37,6 +37,7 @@ events:
     signupLink: https://www.eventbrite.com/e/may-workshop-dutch-kimchi-tickets-1355254987149
     images: /events/dutch-kimchi-workshop
     listImage: /events/dutch-kimchi-workshop/list-image.jpeg
+    archived: true
 pantry:
   - title: KOHLRABI KKAKDUGI 깍두기
     slug: kohlrabi-kkakdugi
@@ -107,7 +108,8 @@ archives:
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
     listImage: /archives/clay-workshop/image1.jpeg
     imageFolder: /archives/kimchi-workshop
-    slug: kimchi-workshop
+    slug: dutch-kimchi-workshop
+    hasEvent: true
   - title: Clay Workshop at Buurhuis Lydia
     description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
     listImage: /archives/clay-workshop/image1.jpeg
@@ -117,7 +119,8 @@ archives:
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
     listImage: /archives/clay-workshop/image1.jpeg
     imageFolder: /archives/kimchi-workshop
-    slug: kimchi-workshop
+    slug: dutch-kimchi-workshop
+    hasEvent: true
   - title: Clay Workshop at Buurhuis Lydia
     description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
     listImage: /archives/clay-workshop/image1.jpeg
@@ -127,7 +130,8 @@ archives:
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
     listImage: /archives/clay-workshop/image1.jpeg
     imageFolder: /archives/kimchi-workshop
-    slug: kimchi-workshop
+    slug: dutch-kimchi-workshop
+    hasEvent: true
   - title: Clay Workshop at Buurhuis Lydia
     description: We spent a day at Buurhuis Lydia learning from our very own clay meastro how to make an unggi.
     listImage: /archives/clay-workshop/image1.jpeg
@@ -137,4 +141,5 @@ archives:
     description: We spent a day learning from our very own kimchi meastro how to make kimchi.
     listImage: /archives/clay-workshop/image1.jpeg
     imageFolder: /archivess/kimchi-workshop
-    slug: kimchi-workshop
+    slug: dutch-kimchi-workshop
+    hasEvent: true
